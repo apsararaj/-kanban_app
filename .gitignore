@@ -1,0 +1,40 @@
+# Frontend Ignores
+caxita_frontend/node_modules/
+caxita_frontend/build/
+caxita_frontend/.env.local
+caxita_frontend/.env.development.local
+caxita_frontend/.env.test.local
+caxita_frontend/.env.production.local
+caxita_frontend/npm-debug.log*
+caxita_frontend/yarn-debug.log*
+caxita_frontend/yarn-error.log*
+
+# Backend Ignores
+caxita_machine_test/vendor/
+caxita_machine_test/node_modules/
+caxita_machine_test/public/build
+caxita_machine_test/public/hot
+caxita_machine_test/public/storage
+caxita_machine_test/storage/*.key
+caxita_machine_test/storage/framework/cache/data/*
+caxita_machine_test/storage/framework/sessions/*
+caxita_machine_test/storage/framework/testing/*
+caxita_machine_test/storage/framework/views/*
+caxita_machine_test/storage/logs/*
+caxita_machine_test/database/*.sqlite
+caxita_machine_test/database/*.sqlite-journal
+caxita_machine_test/.env
+caxita_machine_test/.env.backup
+caxita_machine_test/.env.production
+caxita_machine_test/.phpunit.result.cache
+caxita_machine_test/tests/Feature/bootstrap
+
+# Temporary files
+soketi_temp/
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
